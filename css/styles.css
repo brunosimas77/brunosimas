@@ -260,7 +260,40 @@ img { max-width: 100%; display: block; }
 /* ---------- Seções ---------- */
 
 .section { padding: 110px 0; position: relative; }
-.section--break, .section--proof, .section--diag { background: var(--bg-card); }
+.section--proof, .section--diag { background: var(--bg-card); }
+
+/* Dobras claras (fundo invertido) */
+.section--light {
+  background: #F4F1EA;
+  --text: #0B0F17;
+  --sub: rgba(11, 15, 23, .74);
+  --muted: rgba(11, 15, 23, .52);
+  --border: rgba(11, 15, 23, .1);
+  --border-strong: rgba(11, 15, 23, .2);
+  --bg-card: #FFFFFF;
+  --bg-card-2: #FFFFFF;
+  color: var(--text);
+}
+
+.section--light .btn--ghost {
+  background: rgba(11, 15, 23, .04);
+  backdrop-filter: none;
+}
+
+.section--light .btn--ghost:hover { background: var(--brand-dim); }
+
+.section--light .quote--muted { background: rgba(11, 15, 23, .05); }
+
+.section--light .loss-list li {
+  background: rgba(232, 68, 33, .06);
+  border-color: rgba(232, 68, 33, .22);
+}
+
+.section--light .photo-frame {
+  border-color: rgba(11, 15, 23, .14);
+  box-shadow: 0 24px 60px rgba(11, 15, 23, .18);
+  background: linear-gradient(160deg, rgba(232, 68, 33, .1), transparent 45%), #E9E5DC;
+}
 
 /* ---------- 01. Hero ---------- */
 
